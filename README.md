@@ -6,19 +6,18 @@ The scripts are written in Python and use NumPy for numerical operations.
 
 
 ## Structure 
-We keep the following structure for the scripts:
+We keep the following structure:
 
 ```
-class-demos/          # Scripts used for demonstrations during lectures, organized by topic
-slides/               # Slides for the lectures, organized by topic (also on Canvas)
+class-demos/          # Scripts used for demonstrations, as created during lectures, organized by topic/week
+lectures/             # Slides for the lectures, organized by topic, and scripts used in the slides (both also on Canvas)
 src/
-    nm/               # The main source code for the course, organized by topic
+    nm/               # The main source code for the course, organized by topic (2025/2026: under construction)
         linear/
         nonlinear/
         ode/
         integration/
-tests/                # Testcases
-README.md
+tests/                # Testcases for the nm package (2025/2026: under construction)
 
 ```
 
